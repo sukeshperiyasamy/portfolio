@@ -1,0 +1,38 @@
+[
+  {
+    "role": "Junior Research Fellow",
+    "org": "Indian Institute of Technology Jodhpur, in collaboration with AIIMS Jodhpur (TCS-funded project)",
+    "project": "SERS Biosensor for Early Sepsis Detection",
+    "from": "2026-05",
+    "to": "Present",
+    "bullets": [
+      "Fabricate SERS sensor chips on silicon by metal-assisted chemical etching; trained in cleanroom Ag/Au coating.",
+      "Run Raman studies on bacteria-specific protein markers (LPS, peptidoglycans) relevant to sepsis-causing pathogens.",
+      "Perform sensor calibration, experimental validation, repeatability assessment and troubleshooting.",
+      "Process 120 to 150 Raman measurements per experiment in Python and validate peak assignments against simulated reference data.",
+      "Maintain protocols, SOPs and dated records; prepare validation summaries and technical reports; coordinate with teams at IIT Jodhpur, AIIMS Jodhpur and TCS."
+    ]
+  },
+  {
+    "role": "Workshop Instructor",
+    "org": "KEC College",
+    "project": "4-Day Technical Training",
+    "from": "2026",
+    "to": "2026",
+    "bullets": ["Designed and delivered hands-on training on IoT and embedded systems, Linux and hardware troubleshooting to 35+ students, with demonstrations, exercises and quizzes."]
+  },
+  {
+    "role": "Website Management Intern",
+    "org": "Jodhpur City Knowledge and Innovation Foundation (JCKIF)",
+    "from": "2024-10",
+    "to": "2025-03",
+    "bullets": ["Managed website product listings and stock, monitored the site for downtime, and photographed and edited product images."]
+  },
+  {
+    "role": "Software Testing Intern",
+    "org": "Atos Syntel",
+    "from": "2022-10",
+    "to": "2022-11",
+    "bullets": ["Completed training in test planning, test case design, execution, defect tracking and reporting; performed functional, integration and regression testing in an Agile environment."]
+  }
+]

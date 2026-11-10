@@ -1,0 +1,13 @@
+{
+  "achievements": [
+    "Finalist, Smart India Hackathon 2024 (grand finale)",
+    "1st Prize, Website Creation",
+    "2nd Prize, Code Fighter"
+  ],
+  "certificates": [
+    { "name": "AWS", "issuer": "HCL GUVI", "date": "2023-06" },
+    { "name": "MongoDB", "issuer": "HCL GUVI", "date": "2023-05" }
+  ],
+  "optional": ["Bronze, Inter-Collegiate Taekwondo", "Represented Tamil Nadu, Senior National Softball Championship"],
+  "note": "Show the optional items only if you want a personal touch. Keep certificates low on the page."
+}

@@ -1,0 +1,130 @@
+{
+  "name": "Sukesh Periyasamy",
+  "headline": "Full-stack, AI and biomedical sensing builder",
+  "tagline": "M.Tech, IIT Jodhpur (joint program with AIIMS Jodhpur). I build apps, AI systems and sensing tools for healthcare.",
+  "location": "Tamil Nadu, India",
+  "availability": "Open to entry-level roles in AI engineering, software development and medical-device engineering. Available immediately and open to relocation.",
+  "email": "sukeshperiyasamy@gmail.com",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/sukeshperiyasamy",
+    "github": "https://github.com/sukeshperiyasamy",
+    "iitjOne": "https://iitjone.in"
+  },
+  "showPhone": false,
+  "photo": "assets/photo/profile.jpg",
+  "ogImage": "assets/og/og.png",
+  "nav": [
+    {
+      "label": "Projects",
+      "href": "/projects"
+    },
+    {
+      "label": "Journey",
+      "href": "/journey"
+    },
+    {
+      "label": "Resume",
+      "href": "/resume"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "featuredProjects": [
+    "neobridge",
+    "iitj-one",
+    "doc-rag"
+  ],
+  "resumeFiles": {
+    "master": "resume/Sukesh_Periyasamy_Master_Resume_Public.pdf"
+  },
+  "now": "Building NeoBridge and exploring AI features with safety guardrails. TODO: confirm what to show here, or remove.",
+  "common": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "close": "Close",
+    "mainNav": "Main",
+    "mobileNav": "Mobile",
+    "footerNav": "Contact links",
+    "notFound": {
+      "title": "Page not found",
+      "text": "This page does not exist or has moved.",
+      "home": "Go to the home page",
+      "projects": "View projects"
+    }
+  },
+  "home": {
+    "description": "Portfolio of Sukesh Periyasamy: apps, AI systems and sensing tools for healthcare, with case studies, resume and contact details.",
+    "buttons": {
+      "projects": "View projects",
+      "resume": "Download resume",
+      "contact": "Contact"
+    },
+    "featured": {
+      "title": "Featured projects",
+      "all": "All projects",
+      "cardLink": "Read case study"
+    },
+    "about": {
+      "title": "About",
+      "more": "Read my journey"
+    },
+    "skills": {
+      "title": "Skills"
+    },
+    "contact": {
+      "title": "Get in touch",
+      "email": "Email me",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    },
+    "photoAlt": "Portrait of Sukesh Periyasamy"
+  },
+  "projects": {
+    "title": "Projects",
+    "description": "Apps, AI systems, hardware and research projects by Sukesh Periyasamy.",
+    "filterLabel": "Filter projects by category",
+    "all": "All",
+    "empty": "No projects in this category yet.",
+    "role": "Role",
+    "status": "Status",
+    "stack": "Stack",
+    "live": "Visit live site",
+    "github": "View code on GitHub",
+    "screenshots": "Screenshots",
+    "screenshotAlt": "screenshot",
+    "back": "All projects",
+    "previous": "Previous project",
+    "next": "Next project",
+    "pagination": "More projects"
+  },
+  "journey": {
+    "description": "From a B.Sc. in Information Technology to medical technology research at IIT Jodhpur.",
+    "timelineLabel": "Timeline",
+    "letterTitle": "Motivation letter",
+    "print": "Print / Save as PDF"
+  },
+  "resume": {
+    "title": "Resume",
+    "description": "Resume of Sukesh Periyasamy: view it online or download the PDF.",
+    "download": "Download PDF",
+    "open": "Open in a new tab",
+    "viewerTitle": "Resume of Sukesh Periyasamy (PDF)",
+    "fallback": "Your browser cannot show the PDF here. Use the buttons above to open or download it."
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Get in touch with Sukesh Periyasamy by email, LinkedIn or GitHub.",
+    "linksLabel": "Contact links",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "formTitle": "Send a message",
+    "formNote": "This form opens your email app with the message filled in. Nothing is sent until you press send there.",
+    "name": "Your name",
+    "subject": "Subject",
+    "message": "Message",
+    "submit": "Open in email app"
+  }
+}

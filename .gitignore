@@ -1,0 +1,66 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (the example file is safe to commit)
+.env*
+!.env.example
+
+# private resumes: these contain a phone number, so they never go into the repository
+/resume/Sukesh_Periyasamy_Master_Resume.pdf
+/resume/role-specific/
+
+# editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+
+# Claude Code local settings
+.claude/
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# files copied from assets/ and resume/ by scripts/sync-assets.mjs
+/public/assets/
+/public/resume/
+
+# kept out of the public repository: unpublished research entry and internal project notes
+/content/projects/sers-biosensor-research.md
+/CLAUDE.md
+/PROMPTS.md
+/README.md
+/docs/
+/resume/README.md
