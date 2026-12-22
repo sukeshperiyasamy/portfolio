@@ -8,6 +8,7 @@ const root = process.cwd();
 const copies = [
   ["assets/photo", "public/assets/photo"],
   ["assets/projects", "public/assets/projects"],
+  ["assets/journey", "public/assets/journey"],
   ["assets/og", "public/assets/og"],
   [
     "resume/Sukesh_Periyasamy_Master_Resume_Public.pdf",

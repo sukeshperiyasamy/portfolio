@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Button } from "@/components/Button";
+import { PictureRow } from "@/components/PictureRow";
 import { Prose } from "@/components/Prose";
 import { Tag } from "@/components/Tag";
 import { getProject, getProjects } from "@/lib/content";
@@ -104,22 +104,9 @@ export default async function ProjectPage({ params }: PageProps) {
         {project.screenshots.length > 0 ? (
           <section aria-labelledby="screenshots-heading" className="mt-14">
             <h2 id="screenshots-heading">{labels.screenshots}</h2>
-            <ul className="mt-6 grid gap-4 sm:grid-cols-2">
-              {project.screenshots.map((path, position) => (
-                <li
-                  key={path}
-                  className="relative aspect-[16/10] overflow-hidden rounded-card border border-border bg-bg"
-                >
-                  <Image
-                    src={`/${path}`}
-                    alt={`${project.title}: ${labels.screenshotAlt} ${position + 1}`}
-                    fill
-                    sizes="(min-width: 640px) 360px, 100vw"
-                    className="object-contain"
-                  />
-                </li>
-              ))}
-            </ul>
+            <div className="mt-6">
+              <PictureRow pictures={project.screenshots} />
+            </div>
           </section>
         ) : null}
 

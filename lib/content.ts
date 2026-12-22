@@ -4,6 +4,7 @@ import matter from "gray-matter";
 import achievementsJson from "@/content/achievements.json";
 import educationJson from "@/content/education.json";
 import experienceJson from "@/content/experience.json";
+import journeyPhotosJson from "@/content/journey-photos.json";
 import siteJson from "@/content/site.json";
 import skillsJson from "@/content/skills.json";
 import { site as baseSite, type Site } from "@/lib/site";
@@ -22,6 +23,9 @@ export type SiteContent = Site & {
   ogImage?: string;
   resumeMaster: string;
 };
+
+/** A picture from content, with its size so the page can reserve space for it. */
+export type Picture = { src: string; alt: string; caption?: string; width: number; height: number };
 
 export type SkillGroup = { name: string; items: string[] };
 
@@ -63,6 +67,7 @@ export type JourneyEntry = {
   period?: string;
   title: string;
   markdown: string;
+  photos: Picture[];
 };
 
 export type Journey = { title: string; entries: JourneyEntry[] };
@@ -89,8 +94,10 @@ export type Project = {
   featured: boolean;
   /** False keeps the project off the public site. */
   publish: boolean;
-  /** Only screenshots that exist on disk. */
-  screenshots: string[];
+  /** Card picture. Only set when the file exists on disk. */
+  cover?: string;
+  /** Only pictures that exist on disk. */
+  screenshots: Picture[];
   sections: MarkdownSection[];
 };
 
@@ -213,7 +220,8 @@ function parseMarkdown(body: string, warn: Collector) {
     const result = filterBlocks(text, where, warn);
     hiddenParagraphs += result.hiddenParagraphs;
     if (index === 0) intro = result.markdown;
-    else if (result.markdown) sections.push({ heading: section.heading, markdown: result.markdown });
+    else if (result.markdown)
+      sections.push({ heading: section.heading, markdown: result.markdown });
   });
 
   return { title, intro, sections, hiddenParagraphs };
@@ -260,16 +268,32 @@ function loadBio(warn: Collector): Bio {
   };
 }
 
+/** Keeps complete picture entries whose file exists on disk. */
+function asPictures(value: unknown): Picture[] {
+  if (!Array.isArray(value)) return [];
+  return value.filter(
+    (item): item is Picture =>
+      typeof item?.src === "string" &&
+      typeof item.alt === "string" &&
+      typeof item.width === "number" &&
+      typeof item.height === "number" &&
+      exists(item.src),
+  );
+}
+
 function loadJourney(warn: Collector): Journey {
   const { title, sections } = parseMarkdown(readContentFile("journey.md"), warn);
   const entries = sections.map((section) => {
     const split = section.heading.indexOf(": ");
+    const title = split === -1 ? section.heading : section.heading.slice(split + 2);
+    const photos = asPictures(journeyPhotosJson.filter((photo) => photo.entry === title));
     return split === -1
-      ? { title: section.heading, markdown: section.markdown }
+      ? { title, markdown: section.markdown, photos }
       : {
           period: section.heading.slice(0, split),
-          title: section.heading.slice(split + 2),
+          title,
           markdown: section.markdown,
+          photos,
         };
   });
   return { title, entries };
@@ -324,7 +348,8 @@ function loadProject(fileName: string, warnings: TodoWarning[]): Project {
     links,
     featured: data.featured === true,
     publish: data.publish !== false,
-    screenshots: asStringList(data.screenshots).filter(exists),
+    cover: exists(asString(data.cover)) ? asString(data.cover) : undefined,
+    screenshots: asPictures(data.screenshots),
     sections: parseMarkdown(content, warn).sections,
   };
 }

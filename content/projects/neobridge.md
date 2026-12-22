@@ -10,7 +10,18 @@ links:
   live: "https://neobridge.vercel.app"
   github: "https://github.com/sukeshperiyasamy/NeoBridge"
 featured: true
-screenshots: ["assets/projects/neobridge/01.png", "assets/projects/neobridge/02.png"]
+cover: "assets/projects/neobridge/concept.jpg"
+screenshots:
+  - src: "assets/projects/neobridge/concept.jpg"
+    alt: "A baby carrier with a sensor on its strap, a soft wrist sensor, and a phone showing the app in Hindi with a green status"
+    caption: "Concept picture of the finished product, not a photo of a real device."
+    width: 1280
+    height: 936
+  - src: "assets/projects/neobridge/prototype.jpg"
+    alt: "An ESP32 board wired to temperature sensors and a small battery on white paper"
+    caption: "The working sensor prototype: ESP32, temperature sensor, battery and charging module."
+    width: 1440
+    height: 900
 ---
 
 ## The problem

@@ -9,7 +9,18 @@ stack: ["Arduino Uno", "BioAmp EXG Pill", "Unity 3D", "Python", "Signal processi
 links:
   github: "TODO: add a link if you have a repository"
 featured: false
-screenshots: ["assets/projects/neurosync/01.png"]
+cover: "assets/projects/neurosync/team.jpg"
+screenshots:
+  - src: "assets/projects/neurosync/team.jpg"
+    alt: "Three team members beside a laptop running the game, one holding a VR headset"
+    caption: "Our team at the hackathon, IIT Jodhpur, March 2026."
+    width: 1200
+    height: 900
+  - src: "assets/projects/neurosync/electrodes.jpg"
+    alt: "A person with EMG electrodes on the hand, arm and leg sits facing a laptop showing the signal data"
+    caption: "EMG electrodes and signal capture."
+    width: 750
+    height: 1000
 ---
 
 ## The project

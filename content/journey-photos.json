@@ -1,0 +1,26 @@
+[
+  {
+    "entry": "Smart India Hackathon and the move to IIT Jodhpur",
+    "src": "assets/journey/sih.jpg",
+    "alt": "Four team members in blue shirts beside their project poster and lab samples",
+    "caption": "Smart India Hackathon 2024, grand finale.",
+    "width": 1200,
+    "height": 930
+  },
+  {
+    "entry": "Junior Research Fellow",
+    "src": "assets/journey/workshop.jpg",
+    "alt": "A trainer presenting to students in a computer lab",
+    "caption": "Teaching first-year IT students at Kongu Engineering College, February 2026.",
+    "width": 1290,
+    "height": 712
+  },
+  {
+    "entry": "Junior Research Fellow",
+    "src": "assets/journey/finnovation.jpg",
+    "alt": "A group on stage in front of a FINNOVATION 2026 prize distribution screen",
+    "caption": "FINNOVATION 2026 grand finale, Gurugram.",
+    "width": 1200,
+    "height": 800
+  }
+]

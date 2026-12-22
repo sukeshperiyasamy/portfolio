@@ -10,7 +10,28 @@ links:
   live: "https://iitjone.in"
   github: "https://github.com/Godevs04/IITJ_One"
 featured: true
-screenshots: ["assets/projects/iitj-one/01.png", "assets/projects/iitj-one/02.png"]
+cover: "assets/projects/iitj-one/cover.jpg"
+screenshots:
+  - src: "assets/projects/iitj-one/home.jpg"
+    alt: "IITJ One home screen with the day's mess menu and services"
+    caption: "Home"
+    width: 780
+    height: 1688
+  - src: "assets/projects/iitj-one/bus.jpg"
+    alt: "Bus schedule screen listing departures to the city"
+    caption: "Bus schedule"
+    width: 780
+    height: 1688
+  - src: "assets/projects/iitj-one/mess.jpg"
+    alt: "Mess menu screen with breakfast and lunch items"
+    caption: "Mess menu"
+    width: 780
+    height: 1688
+  - src: "assets/projects/iitj-one/calendar.jpg"
+    alt: "Academic calendar screen with December 2026 dates"
+    caption: "Academic calendar"
+    width: 780
+    height: 1688
 ---
 
 ## The problem

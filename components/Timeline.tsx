@@ -1,3 +1,4 @@
+import { PictureRow } from "@/components/PictureRow";
 import { Prose } from "@/components/Prose";
 import type { JourneyEntry } from "@/lib/content";
 
@@ -16,6 +17,11 @@ export function Timeline({ entries, label }: { entries: JourneyEntry[]; label: s
           <div className="mt-3 text-muted">
             <Prose markdown={entry.markdown} />
           </div>
+          {entry.photos.length > 0 ? (
+            <div className="mt-6">
+              <PictureRow pictures={entry.photos} />
+            </div>
+          ) : null}
         </li>
       ))}
     </ol>
