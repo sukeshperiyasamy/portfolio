@@ -33,7 +33,7 @@ screenshots:
 - **Telephony faults:** I diagnosed and fixed issues with SIP registration, network routing, firewall rules, call setup and audio delivery.
 
 ## How I checked it
-197 backend tests, 1 browser end-to-end test, linting, TypeScript checks and a production build of the frontend.
+201 backend tests, 1 browser end-to-end test, linting, TypeScript checks and a production build of the frontend.
 
 ## Honest notes
 I built and tested the system locally with a landline. It has handled supervised calls, but it is not yet a cloud-hosted, production-scale service. Cloud deployment is future work.

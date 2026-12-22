@@ -25,8 +25,8 @@ TODO: one challenge that taught you the most (for example, the ESP32 sync freeze
 ## May 2026 to November 2026: Junior Research Fellow
 I was a Junior Research Fellow at IIT Jodhpur, in collaboration with AIIMS Jodhpur and TCS, working on a SERS-based biosensor for early sepsis detection: fabricating sensor chips, running Raman measurements, analysing the data in Python and looking after the lab's Raman spectrometer. Earlier in 2026 I taught a four-day hands-on workshop at Kongu Engineering College, and in August I was on the organising team of FINNOVATION 2026, a national hackathon by SBI and IIT Jodhpur.
 
-## December 2026 to now: ADC PrepEase
-I am building ADC PrepEase, a learning and exam platform for dental graduates preparing for the Australian Dental Council written exam, with student and admin portals and a Windows desktop app.
+## December 2026 to now: ADC Prep Ease
+I am building ADC Prep Ease, a learning and exam platform for dental graduates preparing for the Australian Dental Council written exam, with student and admin portals. The web platform is live; the Windows desktop app is built but not yet released.
 
 ## What I want next
 I want to build products where software and sensing improve healthcare, in a team that cares about quality and learning.
