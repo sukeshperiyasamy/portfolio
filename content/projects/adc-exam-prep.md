@@ -8,7 +8,7 @@ status: "Live site, in active development"
 stack: ["Next.js", "React", "TypeScript", "Node.js", "Fastify", "PostgreSQL (Supabase)", "Tauri 2", "Rust", "Better Auth", "Razorpay", "Cloudflare", "Docker", "GitHub Actions", "Playwright"]
 links:
   live: "https://adcprepease.in"
-featured: false
+featured: true
 screenshots: ["assets/projects/adc-exam-prep/01.png"]
 ---
 

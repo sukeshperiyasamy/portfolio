@@ -88,9 +88,17 @@ export default function Home() {
             </Link>
           }
         >
-          <ul className="grid gap-5 md:grid-cols-3">
-            {featured.map((project) => (
-              <li key={project.slug}>
+          <ul className="grid gap-5 md:grid-cols-6">
+            {/* Rows of three; a last row of two fills the full width. */}
+            {featured.map((project, index) => (
+              <li
+                key={project.slug}
+                className={
+                  featured.length % 3 === 2 && index >= featured.length - 2
+                    ? "md:col-span-3"
+                    : "md:col-span-2"
+                }
+              >
                 <ProjectCard project={project} linkLabel={labels.featured.cardLink} />
               </li>
             ))}

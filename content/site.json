@@ -32,8 +32,10 @@
     }
   ],
   "featuredProjects": [
-    "neobridge",
+    "adc-exam-prep",
+    "silioai",
     "iitj-one",
+    "neobridge",
     "doc-rag"
   ],
   "resumeFiles": {

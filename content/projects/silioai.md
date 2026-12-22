@@ -8,7 +8,7 @@ status: "Built and tested locally; not cloud-hosted"
 stack: ["Google Gemini Live", "Asterisk", "FastAPI", "Python", "SIP/RTP", "AudioSocket", "PJSIP", "Next.js", "React", "TypeScript", "SQLAlchemy", "Alembic", "SQLite"]
 links:
   live: "https://silioai-portfolio.netlify.app/"
-featured: false
+featured: true
 screenshots: []
 ---
 

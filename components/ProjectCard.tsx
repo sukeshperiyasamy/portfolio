@@ -21,7 +21,7 @@ export function ProjectCard({ project, linkLabel, headingLevel = "h3" }: Project
             src={`/${project.cover}`}
             alt=""
             fill
-            sizes="(min-width: 768px) 350px, 100vw"
+            sizes="(min-width: 768px) 520px, 100vw"
             className="object-cover"
           />
         ) : (
