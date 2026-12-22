@@ -10,7 +10,18 @@ links:
   live: "https://vr-pattasu-simulator.netlify.app/"
   github: "https://github.com/sukeshperiyasamy/vr-pattasu-simulator"
 featured: false
-screenshots: ["assets/projects/vr-pattasu-simulator/01.png"]
+cover: "assets/projects/vr-pattasu-simulator/fountain.jpg"
+screenshots:
+  - src: "assets/projects/vr-pattasu-simulator/fountain.jpg"
+    alt: "A lit ground fountain throwing sparks in a courtyard at night, with a warmly lit house behind it"
+    caption: "A lit busvanam (ground fountain) in the courtyard."
+    width: 1440
+    height: 900
+  - src: "assets/projects/vr-pattasu-simulator/shop.jpg"
+    alt: "A 3D fireworks shop table with labelled boxes, one of them open"
+    caption: "The 3D shop, with one box open."
+    width: 1440
+    height: 900
 ---
 
 ## What I built
