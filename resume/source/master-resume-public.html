@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sukesh Periyasamy - Resume</title>
+<style>
+  @page { size: A4; margin: 13mm 15mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 9.6pt/1.38 Arial, Helvetica, sans-serif; color: #1a1a1a; }
+  a { color: #2f5d50; text-decoration: none; }
+  header { text-align: center; }
+  h1 { margin: 0; font-size: 20pt; line-height: 1.15; letter-spacing: .03em; color: #2f5d50; }
+  header p { margin: 2pt 0 0; color: #444; }
+  header .headline { font-size: 11pt; color: #1a1a1a; }
+  h2 { margin: 9pt 0 4pt; padding-bottom: 2pt; border-bottom: 1px solid #2f5d50; font-size: 10.5pt; letter-spacing: .05em; color: #2f5d50; break-after: avoid; }
+  p { margin: 0; }
+  .skills p { margin-bottom: 1.5pt; }
+  .item { margin-bottom: 5.5pt; break-inside: avoid; }
+  .row { display: flex; justify-content: space-between; gap: 12pt; }
+  .row h3 { margin: 0; font-size: 10pt; }
+  .row span { flex: none; color: #444; }
+  .sub { font-style: italic; color: #444; }
+  ul { margin: 1.5pt 0 0; padding-left: 13pt; }
+  li { margin-bottom: 1pt; }
+</style>
+</head>
+<body>
+<header>
+  <h1>SUKESH PERIYASAMY</h1>
+  <p class="headline">M.Tech, Medical Technology (IIT Jodhpur) | Software, AI and healthcare technology</p>
+  <p><a href="mailto:sukeshperiyasamy@gmail.com">sukeshperiyasamy@gmail.com</a> | <a href="https://www.linkedin.com/in/sukeshperiyasamy">linkedin.com/in/sukeshperiyasamy</a> | <a href="https://github.com/sukeshperiyasamy">github.com/sukeshperiyasamy</a></p>
+  <p>Tamil Nadu, India | Available immediately | Remote preferred, or Bangalore or Coimbatore</p>
+</header>
+
+<h2>PROFILE SUMMARY</h2>
+<p>M.Tech graduate in Medical Technology from IIT Jodhpur (CGPA 8.53), with an MCA and a B.Sc. in Information Technology, and 14 months of combined research fellowship and internship experience. Builds complete products end to end: ADC PrepEase, a live exam platform with a Windows desktop app; SILIOAI, a multilingual AI voice receptionist; IITJ One, a campus app on both app stores; and NeoBridge, a newborn monitoring system with an ESP32 sensor. Research background in SERS biosensing for early sepsis detection with IIT Jodhpur, AIIMS Jodhpur and TCS.</p>
+
+<h2>SKILLS</h2>
+<div class="skills">
+  <p><b>AI and LLM:</b> Google Gemini Live and Vertex AI, real-time voice AI, RAG and GraphRAG, LLM API integration, local LLMs (Ollama), embeddings and vector search, structured output with validation, retrieval evaluation</p>
+  <p><b>Front end and desktop:</b> React, Next.js, React Native (Expo), TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3, Tauri 2 and Rust</p>
+  <p><b>Back end and databases:</b> Node.js, Express, Fastify, Python FastAPI, REST APIs, Socket.IO, JWT and email OTP, role-based access, PostgreSQL (Supabase, Neon), row-level security, MySQL, MongoDB, Redis, SQLite</p>
+  <p><b>DevOps and testing:</b> Git and GitHub, GitHub Actions CI/CD, Docker, Cloudflare Workers, Vercel, Render, Linux, Playwright, unit, integration, regression and load testing</p>
+  <p><b>Telephony and hardware:</b> Asterisk, PJSIP, SIP/RTP, AudioSocket, ESP32, Arduino, Raspberry Pi, sensor integration, EMG signal acquisition</p>
+  <p><b>Research and lab:</b> Raman and SERS spectroscopy, nanostructured substrate fabrication, DFT (Gaussian 16), spectral data analysis in Python, SOPs, lab equipment management</p>
+</div>
+
+<h2>PROJECTS</h2>
+<div class="item">
+  <div class="row"><h3>ADC PrepEase, Learning and Exam Platform</h3><span><a href="https://adcprepease.in">adcprepease.in</a> | Dec 2026 – Present</span></div>
+  <p class="sub">Next.js, React, TypeScript, Node.js, Fastify, PostgreSQL (Supabase), Tauri 2, Rust, Docker, Cloudflare</p>
+  <ul>
+    <li>Built a platform for dental graduates preparing for the Australian Dental Council written exam, with student and admin portals and a Windows desktop app (about 2 MB installer).</li>
+    <li>Built a timed exam engine with autosave, session recovery, auto-submit, performance reports and competency-based grading, covering 560 assessment questions.</li>
+    <li>Load-tested with 100 concurrent simulated students: 100 of 100 submissions succeeded after optimisation cut errors from 572 to 0.</li>
+    <li>Secured it with device-bound login using TPM-backed keys, role-based access, PostgreSQL row-level security, HMAC and rate limiting; implemented Razorpay integration with server-side verification, signed app updates and CI/CD.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><h3>SILIOAI, Multilingual AI Voice Receptionist</h3><span><a href="https://silioai-portfolio.netlify.app/">Project page</a></span></div>
+  <p class="sub">Python, FastAPI, Google Gemini Live, Asterisk, SIP/RTP, Next.js, TypeScript, SQLite. Developed and tested locally.</p>
+  <ul>
+    <li>Connected real phone calls to Google Gemini Live through Asterisk and a Python backend; tested on supervised calls in English, Tamil, Tanglish, Hindi and Hinglish.</li>
+    <li>Built a FastAPI backend and Next.js dashboard with contact lookup, appointment booking, callback requests, call history, transcripts and lead summaries.</li>
+    <li>Kept the greeting delay under 1.5 seconds in tested calls by pre-connecting Gemini sessions; added audio pacing, caller interruption handling, opt-out and consent-based recording.</li>
+    <li>Verified with 197 backend tests, a browser end-to-end test, linting, TypeScript checks and a production build.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><h3>IITJ One, Campus App for IIT Jodhpur</h3><span><a href="https://iitjone.in">iitjone.in</a> | <a href="https://github.com/Godevs04/IITJ_One">GitHub</a></span></div>
+  <p class="sub">React Native (Expo), Next.js, TypeScript, Express, MongoDB, Redis, Socket.IO, Docker</p>
+  <ul>
+    <li>Built and published the app on Google Play and the Apple App Store: mess menus, bus schedules with live tracking, health centre, academic calendar, campus directory, Wi-Fi help and notices, with offline support.</li>
+    <li>Built the admin console and API with JWT authentication and session revocation, role-based access, Redis rate limiting and an audit log; set up Docker, CI/CD, monitoring, automated API tests and backups.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><h3>NeoBridge, Newborn Kangaroo-Care Monitoring</h3><span><a href="https://neobridge.vercel.app">Live demo</a> | <a href="https://github.com/sukeshperiyasamy/NeoBridge">GitHub</a></span></div>
+  <p class="sub">React Native (Expo), TypeScript, Neon Postgres, Vercel, ESP32, Bluetooth. Early prototype.</p>
+  <ul>
+    <li>Built the app for mother, health-worker and doctor roles, the API, the ESP32 firmware and Bluetooth link, and an AI summary layer (demo mode).</li>
+    <li>The strap sensor reads skin and room temperature, heart rate and heart-rate variability, and the device decides the status itself without a phone or internet.</li>
+    <li>Removed a sync freeze of about 7 seconds in the firmware by keeping a pointer in the ESP32's NVS storage.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><h3>Doc-RAG, Offline GraphRAG Knowledge Base</h3><span>Personal project</span></div>
+  <p class="sub">Python, LightRAG, Ollama, FastEmbed, NetworkX, NanoVectorDB</p>
+  <ul>
+    <li>Built a fully local pipeline over 110+ scientific documents with no cloud APIs, extracting 15,199 entities and 7,252 relationships, with source citations.</li>
+    <li>Benchmarked retrieval on a 10-question test set: 70% Recall@1, 90% Recall@3, 100% Recall@5.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><h3>EMG-Controlled VR Football</h3><span>Mar 2026</span></div>
+  <p class="sub">Team project, 2nd Neuro-Robotics and BCI Hackathon, IIT Jodhpur</p>
+  <ul>
+    <li>A VR football game controlled by muscle signals: EMG from both hands and the right leg mapped to five actions, aimed at accessible gaming and gamified rehabilitation (not clinically tested).</li>
+  </ul>
+</div>
+
+<h2>EXPERIENCE</h2>
+<div class="item">
+  <div class="row"><h3>Junior Research Fellow (6 months), RIMS Lab, IIT Jodhpur</h3><span>May 2026 – Nov 2026</span></div>
+  <p class="sub">Early sepsis detection sensor project with AIIMS Jodhpur and TCS</p>
+  <ul>
+    <li>Fabricated silicon SERS chips by metal-assisted chemical etching and ran Raman and SERS measurements on bacterial cell-wall markers.</li>
+    <li>Processed spectra in Python: baseline correction, smoothing, peak detection, blank comparison and artefact checks.</li>
+    <li>Equipment in-charge for the lab's Raman spectrometer; managed lab chemicals; wrote SOPs and progress reports.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><h3>Website Management Intern (6 months), JCKIF</h3><span>Oct 2024 – Mar 2025</span></div>
+  <p class="sub">Jodhpur City Knowledge and Innovation Foundation</p>
+  <ul><li>Managed website product listings and stock, photographed and edited products, monitored the website for downtime and coordinated fixes.</li></ul>
+</div>
+<div class="item">
+  <div class="row"><h3>Software Testing Intern (2 months), Atos Syntel</h3><span>Oct 2022 – Nov 2022</span></div>
+  <ul><li>Performed functional, integration and regression testing in an Agile team; logged, tracked and verified bugs.</li></ul>
+</div>
+
+<h2>EDUCATION</h2>
+<div class="item">
+  <div class="row"><h3>M.Tech, Medical Technology (CGPA 8.53)</h3><span>2024 – 2026</span></div>
+  <p class="sub">Indian Institute of Technology Jodhpur (joint programme with AIIMS Jodhpur)</p>
+</div>
+<div class="item">
+  <div class="row"><h3>Master of Computer Applications (CGPA 7.20)</h3><span>2022 – 2024</span></div>
+  <p class="sub">Erode Sengunthar Engineering College</p>
+</div>
+<div class="item">
+  <div class="row"><h3>B.Sc., Information Technology (CGPA 6.90)</h3><span>2019 – 2022</span></div>
+  <p class="sub">Kongu Arts and Science College</p>
+</div>
+
+<h2>TEACHING, LEADERSHIP AND RECOGNITION</h2>
+<ul>
+  <li><b>Workshop Trainer, Kongu Engineering College (Feb 2026):</b> 4-day workshop for first-year IT students on computer hardware, website design and deployment, and a Raspberry Pi temperature monitor sending data to the cloud.</li>
+  <li><b>Smart India Hackathon 2024:</b> grand-finale finalist.</li>
+  <li><b>FINNOVATION 2026 (SBI and IIT Jodhpur national hackathon):</b> organising team; coordinated two evaluation rounds across 210 teams from 36 institutions; Certificate of Appreciation.</li>
+  <li><b>College prizes:</b> 1st Prize, Website Creation; 2nd Prize, Code Fighter.</li>
+  <li><b>Certificates:</b> AWS (HCL GUVI, Jun 2023); MongoDB (HCL GUVI, May 2023).</li>
+</ul>
+</body>
+</html>
