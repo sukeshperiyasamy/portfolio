@@ -14,7 +14,7 @@ screenshots: ["assets/projects/iitj-one/01.png", "assets/projects/iitj-one/02.pn
 ---
 
 ## The problem
-Daily campus information was scattered across notices, PDFs and chat groups. Students needed one place for mess menus, bus timings, notices and the academic calendar.
+Daily campus information was scattered across notices, PDFs and chat groups. Students needed one place for mess menus, bus timings, health centre details, Wi-Fi help, notices and the academic calendar.
 
 ## What I built
 - A React Native (Expo) app for Android and iOS, plus a Next.js admin console (installable as a PWA) where staff manage 20+ content modules with draft-to-publish workflow and version history.

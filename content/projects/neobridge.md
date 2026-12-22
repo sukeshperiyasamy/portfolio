@@ -16,6 +16,10 @@ screenshots: ["assets/projects/neobridge/01.png", "assets/projects/neobridge/02.
 ## The problem
 Babies born early or small need long periods of skin-to-skin (kangaroo) care, and cold stress is easy to miss between health-worker visits at home. Families need simple feedback, and health workers need to know which babies need attention first.
 
+## The device
+- An ESP32 sensor on the strap of a skin-to-skin carrier reads skin and room temperature, heart rate and heart-rate variability.
+- The device works out the baby's status itself (green, yellow, red or grey), without needing a phone or the internet. A red alert reaches the ASHA health worker within a minute.
+
 ## What I built
 - A cross-platform app (React Native, Expo, TypeScript) with three role-based views for mothers, ASHA health workers and doctors, in Hindi and English, with text-to-speech for low-literacy users, phone-OTP login, 15-day trend charts and CSV export.
 - Classic Bluetooth connectivity between an ESP32 temperature band and the app through a custom native Android module: live readings every 2 seconds, backup on the band's SD card while the phone is away, and offline-first sync that confirms each reading.
@@ -32,4 +36,4 @@ The first firmware version rewrote its whole SD-card file on every sync confirma
 - Offline-first at both ends: the band works without the phone, and the phone works without the network.
 
 ## Honest notes
-The AI layer runs in demo mode. The system has been tested with demo accounts only; there are no real-patient users.
+This is an early prototype, and the alert thresholds still need a calibration study. The AI layer runs in demo mode. The system has been tested with demo accounts only; there are no real-patient users.

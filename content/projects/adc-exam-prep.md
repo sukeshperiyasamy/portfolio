@@ -1,5 +1,5 @@
 ---
-title: "ADC Prep Ease: Exam Preparation Platform"
+title: "ADC PrepEase: Exam Preparation Platform"
 slug: "adc-exam-prep"
 category: ["Apps and Web"]
 summary: "A learning and examination platform for dental graduates preparing for the Australian Dental Council written exam, with web portals, a Windows desktop app, timed exams and role-based administration."
@@ -28,10 +28,7 @@ Email OTP sign-in, role-based access control, PostgreSQL row-level security, ses
 Cloud deployment on Cloudflare Workers, Render, Vercel and Supabase, with custom domains and HTTPS. CI/CD with GitHub Actions and Docker, database migrations, backup and recovery procedures, and automated tests with Playwright.
 
 ## How I measured it
-In a load test with 100 synthetic students (not real users), all 100 exam submissions succeeded. Backend optimisation took the same test from 572 errors to none. The platform handles 560 assessment questions and 57 database tables, and the Windows installer is about 2 MB.
+In a load test with 100 concurrent simulated students, all 100 exam submissions succeeded, after optimisation cut errors from 572 to 0. The platform has 560 assessment questions and 57 database tables, and the Windows installer is about 2 MB.
 
 ## Honest notes
-The load-test figures come from synthetic students on my own test setup, not from real exam traffic.
-
-## Notes before publishing
-TODO: confirm the load-test figures (572 to 0 errors, 100 of 100 submissions) against your saved results, and confirm Razorpay payments are not yet live. TODO: add a GitHub link only if the repository is public; the old link pointed to an earlier version of this project, so it was removed.
+The load-test figures come from simulated students, not real exam traffic.

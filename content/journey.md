@@ -19,11 +19,14 @@ I worked as a Website Management Intern at JCKIF, managing product listings and 
 TODO: the moment you decided to build and publish an app.
 
 ## 2025 to 2026: Building and publishing
-I built and published IITJ One for IIT Jodhpur students on the Google Play Store and Apple App Store, built NeuroSync (a real-time EMG control system), and built Doc-RAG, a fully local AI knowledge system with its own retrieval benchmark. I built ADC Exam Prep, a full exam-preparation platform with payments, and NeoBridge, a newborn temperature monitoring system where I built the apps, the API and the ESP32 firmware that pairs with the app.
+I built and published IITJ One for IIT Jodhpur students on the Google Play Store and Apple App Store, built NeuroSync (a real-time EMG control system), and built Doc-RAG, a fully local AI knowledge system with its own retrieval benchmark. I built NeoBridge, a newborn monitoring system where I made the apps, the API and the ESP32 firmware that pairs with the app, and SILIOAI, a multilingual AI voice receptionist that I tested on supervised real calls.
 TODO: one challenge that taught you the most (for example, the ESP32 sync freeze that you fixed).
 
-## May 2026 to now: Junior Research Fellow
-I am a Junior Research Fellow at IIT Jodhpur, in collaboration with AIIMS Jodhpur and TCS, working on a SERS-based biosensor for early sepsis detection: fabricating sensor chips, running Raman measurements, calibrating and validating results, and analysing the data in Python. In 2026 I also taught a four-day hands-on workshop on IoT, embedded systems and Linux to more than 35 students.
+## May 2026 to November 2026: Junior Research Fellow
+I was a Junior Research Fellow at IIT Jodhpur, in collaboration with AIIMS Jodhpur and TCS, working on a SERS-based biosensor for early sepsis detection: fabricating sensor chips, running Raman measurements, analysing the data in Python and looking after the lab's Raman spectrometer. Earlier in 2026 I taught a four-day hands-on workshop at Kongu Engineering College, and in August I was on the organising team of FINNOVATION 2026, a national hackathon by SBI and IIT Jodhpur.
+
+## December 2026 to now: ADC PrepEase
+I am building ADC PrepEase, a learning and exam platform for dental graduates preparing for the Australian Dental Council written exam, with student and admin portals and a Windows desktop app.
 
 ## What I want next
 I want to build products where software and sensing improve healthcare, in a team that cares about quality and learning.

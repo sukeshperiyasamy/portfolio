@@ -1,10 +1,11 @@
 {
   "groups": [
-    { "name": "AI and Data", "items": ["RAG and GraphRAG (LightRAG)", "Local LLMs (Ollama)", "Embeddings (FastEmbed, ONNX)", "Vector and graph stores (NanoVectorDB, NetworkX)", "Structured LLM output with schema validation and fallback", "AI guardrails", "Retrieval evaluation (Recall@K)", "Python (NumPy, Pandas, Matplotlib)"] },
-    { "name": "Backend and Cloud", "items": ["Node.js", "Express", "Hono", "REST APIs", "Zod validation", "PostgreSQL (Neon, Prisma)", "MongoDB", "Redis", "Socket.IO", "JWT and OTP authentication", "Docker", "GitHub Actions CI/CD", "Vercel", "Render", "Prometheus and Grafana", "AWS (S3, EC2)"] },
-    { "name": "Apps and Web", "items": ["React Native (Expo)", "React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "Firebase (FCM, Analytics, Crashlytics)", "Android native modules", "Offline-first sync"] },
-    { "name": "Embedded and Biomedical", "items": ["ESP32 firmware (C++, Arduino)", "Bluetooth", "Arduino", "Raspberry Pi", "Sensor integration", "EMG acquisition", "Raman and SERS measurements", "Sensor calibration", "Signal processing", "SERS chip fabrication (metal-assisted chemical etching)"] },
-    { "name": "Quality and Documentation", "items": ["Test planning and design", "Functional, integration and regression testing", "Automated API testing", "Defect tracking", "SOPs and protocols", "Validation summaries", "Technical reports", "Git and GitHub", "Postman", "Agile"] }
+    { "name": "AI and Data", "items": ["Google Gemini Live (Vertex AI)", "Real-time voice AI", "RAG and GraphRAG (LightRAG)", "LLM API integration", "Local LLMs (Ollama)", "Embeddings and vector search", "Structured LLM output with schema validation and fallback", "AI guardrails", "Retrieval evaluation (Recall@K)", "Python (NumPy, Pandas, Matplotlib)"] },
+    { "name": "Backend and Databases", "items": ["Node.js", "Express", "Fastify", "Hono", "Python FastAPI", "REST APIs", "PostgreSQL (Supabase, Neon)", "Row-level security", "MySQL", "MongoDB", "Redis", "SQLite", "Socket.IO", "JWT and OTP authentication"] },
+    { "name": "Apps, Web and Desktop", "items": ["React Native (Expo)", "React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "Tauri 2 and Rust (Windows desktop)", "Firebase (FCM, Analytics, Crashlytics)", "Android native modules", "Offline-first sync"] },
+    { "name": "Cloud, DevOps and Testing", "items": ["Docker", "GitHub Actions CI/CD", "Cloudflare Workers", "Vercel", "Render", "AWS (S3, EC2)", "Linux", "Prometheus and Grafana", "Playwright", "Unit, integration and load testing", "Functional and regression testing", "Git and GitHub"] },
+    { "name": "Telephony", "items": ["Asterisk", "PJSIP", "SIP/RTP", "AudioSocket"] },
+    { "name": "Hardware and Research", "items": ["ESP32 firmware (C++, Arduino)", "Bluetooth", "Arduino", "Raspberry Pi", "Sensor integration", "EMG acquisition", "Signal processing", "Raman and SERS spectroscopy", "SERS chip fabrication", "DFT (Gaussian 16)", "SOPs and technical reports"] }
   ],
   "note": "Add a skill here only if you can demonstrate it in an interview."
 }
