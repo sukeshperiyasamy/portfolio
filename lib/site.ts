@@ -19,6 +19,11 @@ export type HomeLabels = {
   buttons: { projects: string; resume: string; contact: string };
   featured: { title: string; all: string; cardLink: string };
   about: { title: string; more: string };
+  facts: { label: string; location: string; education: string; availability: string };
+  experience: { title: string; resume: string };
+  education: { title: string; cgpa: string; achievements: string };
+  /** Word between two dates, as in "2024 to 2026". */
+  periodJoiner: string;
   skills: { title: string };
   contact: { title: string; email: string; linkedin: string; github: string };
   photoAlt: string;

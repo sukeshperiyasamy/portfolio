@@ -70,6 +70,22 @@
       "title": "About",
       "more": "Read my journey"
     },
+    "facts": {
+      "label": "At a glance",
+      "location": "Based in",
+      "education": "Education",
+      "availability": "Availability"
+    },
+    "experience": {
+      "title": "Experience",
+      "resume": "Full details in the resume"
+    },
+    "education": {
+      "title": "Education",
+      "cgpa": "CGPA",
+      "achievements": "Achievements"
+    },
+    "periodJoiner": "to",
     "skills": {
       "title": "Skills"
     },

@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { Suspense, useState } from "react";
+import { NavLink } from "@/components/NavLink";
 import type { CommonLabels, NavItem } from "@/lib/site";
 
 type HeaderProps = {
@@ -10,11 +11,20 @@ type HeaderProps = {
   labels: Pick<CommonLabels, "menu" | "close" | "mainNav" | "mobileNav">;
 };
 
+const desktopLink = "relative flex h-16 items-center text-[15px] transition-colors hover:text-accent";
+const desktopActive =
+  "text-text after:absolute after:inset-x-0 after:bottom-[-1px] after:h-px after:bg-accent";
+const desktopInactive = "text-muted";
+
+const mobileLink = "flex h-11 items-center hover:text-accent";
+const mobileActive = "font-medium text-accent";
+const mobileInactive = "text-text";
+
 export function Header({ name, nav, labels }: HeaderProps) {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="border-b border-border bg-bg print:hidden">
+    <header className="sticky top-0 z-40 border-b border-border bg-bg print:hidden">
       <div className="mx-auto flex h-16 max-w-grid items-center justify-between px-5 md:px-8">
         <Link
           href="/"
@@ -28,12 +38,23 @@ export function Header({ name, nav, labels }: HeaderProps) {
           <ul className="flex items-center gap-8">
             {nav.map((item) => (
               <li key={item.href}>
-                <Link
-                  href={item.href}
-                  className="text-[15px] text-muted transition-colors hover:text-accent"
+                {/* The current page is only known in the browser for some routes, so a plain link is shown first. */}
+                <Suspense
+                  fallback={
+                    <Link href={item.href} className={`${desktopLink} ${desktopInactive}`}>
+                      {item.label}
+                    </Link>
+                  }
                 >
-                  {item.label}
-                </Link>
+                  <NavLink
+                    href={item.href}
+                    className={desktopLink}
+                    activeClassName={desktopActive}
+                    inactiveClassName={desktopInactive}
+                  >
+                    {item.label}
+                  </NavLink>
+                </Suspense>
               </li>
             ))}
           </ul>
@@ -59,13 +80,27 @@ export function Header({ name, nav, labels }: HeaderProps) {
         <ul className="mx-auto max-w-grid px-5 py-2">
           {nav.map((item) => (
             <li key={item.href}>
-              <Link
-                href={item.href}
-                onClick={() => setOpen(false)}
-                className="flex h-11 items-center text-text hover:text-accent"
+              <Suspense
+                fallback={
+                  <Link
+                    href={item.href}
+                    onClick={() => setOpen(false)}
+                    className={`${mobileLink} ${mobileInactive}`}
+                  >
+                    {item.label}
+                  </Link>
+                }
               >
-                {item.label}
-              </Link>
+                <NavLink
+                  href={item.href}
+                  onClick={() => setOpen(false)}
+                  className={mobileLink}
+                  activeClassName={mobileActive}
+                  inactiveClassName={mobileInactive}
+                >
+                  {item.label}
+                </NavLink>
+              </Suspense>
             </li>
           ))}
         </ul>
