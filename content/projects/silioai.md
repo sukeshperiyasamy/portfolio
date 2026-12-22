@@ -9,7 +9,18 @@ stack: ["Google Gemini Live", "Asterisk", "FastAPI", "Python", "SIP/RTP", "Audio
 links:
   live: "https://silioai-portfolio.netlify.app/"
 featured: true
-screenshots: []
+cover: "assets/projects/silioai/overview.png"
+screenshots:
+  - src: "assets/projects/silioai/overview.png"
+    alt: "SILIOAI dashboard overview with today's calls, leads, callbacks and a setup guide"
+    caption: "Dashboard overview, running locally on test data."
+    width: 1366
+    height: 840
+  - src: "assets/projects/silioai/contacts.png"
+    alt: "SILIOAI contacts screen with search, filters and four sample contacts"
+    caption: "Contacts, with fictional sample records."
+    width: 1366
+    height: 840
 ---
 
 ## What I built

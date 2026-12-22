@@ -9,7 +9,18 @@ stack: ["Next.js", "React", "TypeScript", "Node.js", "Fastify", "PostgreSQL (Sup
 links:
   live: "https://adcprepease.in"
 featured: true
-screenshots: ["assets/projects/adc-exam-prep/01.png"]
+cover: "assets/projects/adc-exam-prep/home.png"
+screenshots:
+  - src: "assets/projects/adc-exam-prep/home.png"
+    alt: "ADC Prep Ease home page with an example of a timed mock exam and report"
+    caption: "Home page of the live site, with an example of the exam screen."
+    width: 1600
+    height: 1000
+  - src: "assets/projects/adc-exam-prep/features.png"
+    alt: "Features page listing clinical scenarios, timed mocks, explanations and feedback"
+    caption: "Features page of the live site."
+    width: 1600
+    height: 1000
 ---
 
 ## What I built
